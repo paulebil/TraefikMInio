@@ -6,7 +6,7 @@ import os
 
 def main():
     client = Minio(
-        "minio.ebilpaul.store",
+        "minio.localhost",
         access_key="admin",
         secret_key="supersecret",
         secure=True
